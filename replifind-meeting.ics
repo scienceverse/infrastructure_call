@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//scienceverse//RepliFind//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:replifind-consortium-meeting-20270106@scienceverse.org
+DTSTAMP:20261127T120000Z
+DTSTART:20270106T130000Z
+DTEND:20270106T140000Z
+SUMMARY:RepliFind – Consortium Building Meeting
+LOCATION:Online via Microsoft Teams
+DESCRIPTION:Online consortium-building meeting for RepliFind\, an Open Scie
+ nce NL infrastructure call proposal.\n\nRegister: https://forms.cloud.micr
+ osoft/e/JJbnweHqTC\nRegistered participants receive the meeting details an
+ d the Microsoft Teams invitation.\n\nMore information: https://www.science
+ verse.org/infrastructure_call/
+URL:https://www.scienceverse.org/infrastructure_call/
+END:VEVENT
+END:VCALENDAR
