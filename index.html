@@ -14,6 +14,7 @@
   <p class="subtitle"><a href="https://www.openscience.nl/en/calls/open-science-infrastructure" target="_blank" rel="noopener">OpenScienceNL Infrastructure Call Proposal</a></p>
 </header>
 
+<div class="sidebar">
 <aside class="meeting">
   <h2>RepliFind – Consortium Building Meeting</h2>
   <dl class="when">
@@ -22,7 +23,6 @@
     <dt>Location</dt><dd>Online via Microsoft Teams</dd>
   </dl>
   <p>We are organising an online consortium-building meeting to bring together researchers, research infrastructure developers and other stakeholders interested in the development of RepliFind.</p>
-  <p>RepliFind aims to identify replications at scale by combining automated information extraction from scientific literature, similarity-based identification of replication studies, and transparent validation workflows.</p>
   <p>Researchers and organisations with expertise in open science, research software, text mining, scholarly communication, research integrity, data infrastructure and validation are particularly welcome.</p>
   <h3>Interested in joining?</h3>
   <p>Please register using the registration link below. We will share the meeting details and Microsoft Teams invitation with registered participants.</p>
@@ -34,6 +34,16 @@
     <a href="replifind-meeting.ics" download>Apple or other (.ics file)</a>
   </p>
 </aside>
+
+<aside class="meeting contact">
+  <h2>Contact our Project Manager</h2>
+  <figure class="person small">
+    <img src="images/people/arslankaya.jpg" alt="Yaz Armağan Arslankaya" width="100" height="100">
+    <figcaption><a href="https://research.tue.nl/p/en/persons/yaz-arma%C4%9Fan-arslankaya" target="_blank" rel="noopener">Yaz Armağan Arslankaya</a></figcaption>
+  </figure>
+  <p>Yaz assists the team in completing the grant proposal, will manage the contact with collaborators, and safeguard the planning towards the submission deadline. Reach out to Yaz with any questions about our proposal and the consortium.</p>
+</aside>
+</div>
 
 <main>
   <figure class="person">
@@ -74,17 +84,6 @@
     </div>
     <p>Automated text extraction is only valuable for the scientific community if it is sufficiently accurate. This requires extensive validation, and a transparent iterative validation pipeline, for all modules that extract information from the scientific literature. Providing this information is harder than it seems. Most automated tools currently do not transparently provide validation information. We will develop a transparent universal workflow for the validation of tools that automatically extract information from scientific papers, compare the information against ground truth data, and allow iterative updates as modules and AI models improve.</p>
     <p>We will first create ground truth for modules that extract information about replication studies, including potential moderator information such as population characteristics, and measures used in the studies. We will then build infrastructure for continuous validation. When parts of the pipeline improve, such as the software that reads PDFs, or the AI models used to classify the extracted information, all modules are rerun, and the validation statistics of every module are updated. When new ground truth is added for one module, only that module is rerun on the relevant papers. Documentation will make it easy for the community to contribute new ground truth sets. We will build the validation workflow into Metacheck, and demonstrate the transparent communication of error rates. The workflow will be generalized to other tools that aim to accurately extract and classify information from the scientific literature, and we will assist other tool builders in adopting a transparent validation workflow.</p>
-  </section>
-
-  <section>
-    <h2>Project Manager</h2>
-    <div class="people">
-      <figure class="person small">
-        <img src="images/people/arslankaya.jpg" alt="Yaz Armağan Arslankaya" width="100" height="100">
-        <figcaption><a href="https://research.tue.nl/p/en/persons/yaz-arma%C4%9Fan-arslankaya" target="_blank" rel="noopener">Yaz Armağan Arslankaya</a></figcaption>
-      </figure>
-    </div>
-    <p>Yaz assists the team in completing the grant proposal, will manage the contact with collaborators, and safeguard the planning towards the submission deadline.</p>
   </section>
 </main>
 </div>

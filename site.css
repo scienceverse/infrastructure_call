@@ -58,7 +58,7 @@ a:hover { color: var(--green-dark); }
   padding: 0 16px 40px;
 }
 .page > .masthead { grid-area: header; }
-.page > .meeting  { grid-area: aside; }
+.page > .sidebar { grid-area: aside; min-width: 0; }
 .page > main      { grid-area: main; }
 @media (max-width: 1100px) {
   .page { grid-template-columns: minmax(0, 820px); grid-template-areas: "header" "aside" "main"; }
@@ -86,6 +86,11 @@ a:hover { color: var(--green-dark); }
 }
 .meeting .register:hover { background: var(--green-dark); color: #fff; }
 .meeting .calendar { margin: 0; color: #5E5C58; }
+/* the second box: the project manager, photo and name centred */
+.meeting + .meeting { margin-top: 20px; }
+.meeting.contact h2 { text-align: center; }
+.meeting.contact .person.small { margin: 0 auto 10px; }
+.meeting.contact p { margin: 0; }
 @media (max-width: 1100px) {
   .meeting { margin-top: 24px; }
 }
