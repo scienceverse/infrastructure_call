@@ -85,7 +85,7 @@ main > section p { text-align: justify; hyphens: auto; }
 section h2, section h3 { text-align: center; }
 section h2 { font-size: 1.25rem; margin: 28px 0 6px; border-bottom: 1px solid #CFCDC8;
              padding-bottom: 4px; }
-section h3 { font-size: 1.05rem; margin: 18px 0 4px; }
+section h3 { font-size: 1.2rem; margin: 22px 0 6px; }
 /* co-applicants and project manager: smaller photos side by side */
 .people { display: flex; flex-wrap: wrap; gap: 24px; justify-content: center; }
 .person.small { margin: 6px 0 0; width: 200px; }
