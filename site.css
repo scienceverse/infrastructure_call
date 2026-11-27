@@ -1,0 +1,86 @@
+/* The rules of the PsyArXiv Metacheck page (lakens.github.io/psyarxiv_metacheck,
+   site.css) that this page uses.
+   Font: Cabin, a humanist sans serif (SIL Open Font License, fonts/OFL-Cabin.txt). */
+
+@font-face {
+  font-family: "Cabin";
+  src: url("fonts/Cabin.ttf") format("truetype");
+  font-weight: 400 700;
+  font-stretch: 75% 100%;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Cabin";
+  src: url("fonts/Cabin-Italic.ttf") format("truetype");
+  font-weight: 400 700;
+  font-stretch: 75% 100%;
+  font-style: italic;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: light;
+  --green: #2F6F1C;        /* the logo's green */
+  --green-dark: #1E4A10;
+  --bg: #E9E8E5;           /* light grey page */
+  --text: #262624;
+}
+
+* { box-sizing: border-box; }
+
+html { background: var(--bg); }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Cabin", "Gill Sans", "Gill Sans MT", "Segoe UI", sans-serif;
+  font-size: 17px;
+  line-height: 1.6;
+  font-kerning: normal;
+  -webkit-font-smoothing: antialiased;
+}
+
+a { color: var(--green); text-decoration-thickness: 1px; text-underline-offset: 2px; }
+a:hover { color: var(--green-dark); }
+
+/* ---- title ---- */
+.masthead {
+  text-align: center;
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 40px 16px 0;
+}
+.logo { display: block; margin: 0 auto 10px; width: 76px; height: auto; }
+.masthead h1 {
+  margin: 0;
+  font-size: 2.6rem;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  color: var(--text);
+}
+
+main { max-width: 1180px; margin: 0 auto; padding: 0 16px 40px; }
+
+/* paragraphs added below the introduction: the same width as the introduction */
+main > p { max-width: 820px; margin: 0 auto 1em; text-align: justify; hyphens: auto; }
+
+/* ---- introduction with a drop capital ---- */
+.intro {
+  max-width: 820px;
+  margin: 28px auto 36px;
+  text-align: justify;
+  hyphens: auto;
+}
+.intro::first-letter {
+  float: left;
+  font-size: 4.6em;
+  line-height: 0.82;
+  font-weight: 400;
+  margin: 0.06em 0.08em 0 0;
+  color: var(--text);
+}
+
+@media (max-width: 600px) {
+  .intro { text-align: left; }
+}
