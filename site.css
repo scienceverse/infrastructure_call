@@ -1,7 +1,3 @@
-/* The rules of the PsyArXiv Metacheck page (lakens.github.io/psyarxiv_metacheck,
-   site.css) that this page uses.
-   Font: Cabin, a humanist sans serif (SIL Open Font License, fonts/OFL-Cabin.txt). */
-
 @font-face {
   font-family: "Cabin";
   src: url("fonts/Cabin.ttf") format("truetype");
@@ -21,18 +17,20 @@
 
 :root {
   color-scheme: light;
-  --green: #2F6F1C;        /* the logo's green */
+  --green: #2F6F1C;
   --green-dark: #1E4A10;
-  --bg: #E9E8E5;           /* light grey page */
+  --bg: #E9E8E5;
+  --card: #F4F3F1;
+  --line: #CFCDC8;
   --text: #262624;
+  --muted: #5E5C58;
 }
 
 * { box-sizing: border-box; }
 
-html { background: var(--bg); }
+html, body { background: var(--bg); }
 body {
   margin: 0;
-  background: var(--bg);
   color: var(--text);
   font-family: "Cabin", "Gill Sans", "Gill Sans MT", "Segoe UI", sans-serif;
   font-size: 17px;
@@ -44,8 +42,6 @@ body {
 a { color: var(--green); text-decoration-thickness: 1px; text-underline-offset: 2px; }
 a:hover { color: var(--green-dark); }
 
-/* ---- page: the text in a column of 820px, the meeting panel to its right;
-   on a narrow screen one column, with the panel between title and text ---- */
 .page {
   display: grid;
   grid-template-columns: minmax(0, 820px) 300px;
@@ -57,111 +53,90 @@ a:hover { color: var(--green-dark); }
   margin: 0 auto;
   padding: 0 16px 40px;
 }
-.page > .masthead { grid-area: header; }
-.page > .sidebar { grid-area: aside; min-width: 0; }
-.page > main      { grid-area: main; }
-@media (max-width: 1100px) {
-  .page { grid-template-columns: minmax(0, 820px); grid-template-areas: "header" "aside" "main"; }
-}
+.masthead { grid-area: header; text-align: center; padding-top: 40px; }
+.sidebar { grid-area: aside; min-width: 0; }
+main { grid-area: main; min-width: 0; }
 
-/* ---- meeting panel: the card style of the PsyArXiv page's site.css (.tool) ---- */
-.meeting {
-  margin-top: 40px;
-  background: #F4F3F1;
-  border: 1px solid #CFCDC8;
-  border-top: 3px solid var(--green);
-  border-radius: 4px;
-  padding: 16px 20px 18px;
-  font-size: 0.92rem;
-}
-.meeting h2 { margin: 0 0 10px; font-size: 1.2rem; line-height: 1.3; }
-.meeting h3 { margin: 14px 0 4px; font-size: 1rem; }
-.meeting p { margin: 0 0 10px; }
-.meeting .when { display: grid; grid-template-columns: auto 1fr; gap: 2px 10px; margin: 0 0 12px; }
-.meeting .when dt { font-weight: 600; }
-.meeting .when dd { margin: 0; }
-.meeting .register {
-  display: block; margin: 4px 0 12px; padding: 9px 12px; border-radius: 3px;
-  background: var(--green); color: #fff; font-weight: 600; text-align: center; text-decoration: none;
-}
-.meeting .register:hover { background: var(--green-dark); color: #fff; }
-.meeting .calendar { margin: 0; color: #5E5C58; }
-/* the second box: the project manager, photo and name centred */
-.meeting + .meeting { margin-top: 20px; }
-.meeting.contact h2 { text-align: center; }
-.meeting.contact .person.small { margin: 0 auto 10px; }
-.meeting.contact p { margin: 0; }
-@media (max-width: 1100px) {
-  .meeting { margin-top: 24px; }
-}
-
-/* ---- title ---- */
-.masthead {
-  text-align: center;
-  padding: 40px 0 0;
-}
-.masthead h1 {
-  margin: 0;
-  font-size: 2.6rem;
-  font-weight: 700;
-  letter-spacing: 0.01em;
-  color: var(--text);
-}
-
-/* the line under the title: the .subtitle rule of the PsyArXiv page's site.css */
+h1 { margin: 0; font-size: 2.6rem; font-weight: 700; letter-spacing: 0.01em; }
 .subtitle {
-  margin: 4px auto 0;
-  max-width: 820px;
+  margin: 4px 0 0;
   padding-bottom: 18px;
   font-size: 1.2rem;
   font-weight: 500;
-  color: #5E5C58;
+  color: var(--muted);
   border-bottom: 1px solid var(--green);
 }
 
-main { min-width: 0; }
+.meeting {
+  margin-top: 40px;
+  padding: 16px 20px 18px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--green);
+  font-size: 0.92rem;
+}
+.meeting + .meeting { margin-top: 20px; }
+.meeting h2 { margin: 0 0 10px; font-size: 1.2rem; line-height: 1.3; }
+.meeting h3 { margin: 14px 0 4px; font-size: 1rem; }
+.meeting p { margin: 0 0 10px; }
+.when { display: grid; grid-template-columns: auto 1fr; gap: 2px 10px; margin: 0 0 12px; }
+.when dt { font-weight: 600; }
+.when dd { margin: 0; }
+.register {
+  display: block;
+  margin: 4px 0 12px;
+  padding: 9px 12px;
+  background: var(--green);
+  color: #fff;
+  font-weight: 600;
+  text-align: center;
+  text-decoration: none;
+}
+.register:hover { background: var(--green-dark); color: #fff; }
+.meeting .calendar { margin: 0; color: var(--muted); }
+.contact h2 { text-align: center; }
+.contact .person.small { margin: 0 auto 10px; }
+.contact p { margin: 0; }
 
-/* ---- applicant: photo with the name below it ---- */
 .person { margin: 28px auto 0; text-align: center; }
-.person img { display: block; margin: 0 auto 8px; width: 140px; height: 140px;
-              border-radius: 50%; object-fit: cover; }
+.person img {
+  display: block;
+  width: 140px;
+  height: 140px;
+  margin: 0 auto 8px;
+  border-radius: 50%;
+  object-fit: cover;
+}
 .person figcaption { font-size: 1.2rem; font-weight: 600; }
-
-/* ---- sections: the width of the introduction; headings as the "about"
-   headings of the PsyArXiv page ---- */
-main > section { max-width: 820px; margin: 0 auto; }
-main > section p { text-align: justify; hyphens: auto; }
-section h2, section h3 { text-align: center; }
-section h2 { font-size: 1.25rem; margin: 28px 0 6px; border-bottom: 1px solid #CFCDC8;
-             padding-bottom: 4px; }
-section h3 { font-size: 1.2rem; margin: 22px 0 6px; }
-/* co-applicants and project manager: smaller photos side by side */
-.people { display: flex; flex-wrap: wrap; gap: 24px; justify-content: center; }
+.people { display: flex; flex-wrap: wrap; justify-content: center; gap: 24px; }
 .person.small { margin: 6px 0 0; width: 200px; }
 .person.small img { width: 100px; height: 100px; }
 .person.small figcaption { font-size: 1rem; font-weight: 500; }
 
-@media (max-width: 600px) {
-  main > section p { text-align: left; }
+section h2, section h3 { text-align: center; }
+section h2 {
+  margin: 28px 0 6px;
+  padding-bottom: 4px;
+  font-size: 1.25rem;
+  border-bottom: 1px solid var(--line);
 }
+section h3 { margin: 22px 0 6px; font-size: 1.2rem; }
+section p { text-align: justify; hyphens: auto; }
 
-/* ---- introduction with a drop capital ---- */
-.intro {
-  max-width: 820px;
-  margin: 12px auto 0;
-  text-align: justify;
-  hyphens: auto;
-}
-/* the large first word ("If"), in place of a large first letter only */
-.intro .dropcap {
+.intro { margin: 12px 0 0; }
+.dropcap {
   float: left;
+  margin: 0.06em 0.08em 0 0;
   font-size: 4.6em;
   line-height: 0.82;
   font-weight: 400;
-  margin: 0.06em 0.08em 0 0;
-  color: var(--text);
 }
 
+@media (max-width: 1100px) {
+  .page { grid-template-columns: minmax(0, 820px); grid-template-areas: "header" "aside" "main"; }
+  .meeting { margin-top: 24px; }
+  .meeting + .meeting { margin-top: 20px; }
+}
 @media (max-width: 600px) {
-  .intro { text-align: left; }
+  section p { text-align: left; }
 }
