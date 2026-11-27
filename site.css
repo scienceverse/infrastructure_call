@@ -59,6 +59,17 @@ a:hover { color: var(--green-dark); }
   color: var(--text);
 }
 
+/* the line under the title: the .subtitle rule of the PsyArXiv page's site.css */
+.subtitle {
+  margin: 4px auto 0;
+  max-width: 820px;
+  padding-bottom: 18px;
+  font-size: 1.2rem;
+  font-weight: 500;
+  color: #5E5C58;
+  border-bottom: 1px solid var(--green);
+}
+
 main { max-width: 1180px; margin: 0 auto; padding: 0 16px 40px; }
 
 /* ---- applicant: photo with the name below it ---- */
@@ -71,10 +82,15 @@ main { max-width: 1180px; margin: 0 auto; padding: 0 16px 40px; }
    headings of the PsyArXiv page ---- */
 main > section { max-width: 820px; margin: 0 auto; }
 main > section p { text-align: justify; hyphens: auto; }
+section h2, section h3 { text-align: center; }
 section h2 { font-size: 1.25rem; margin: 28px 0 6px; border-bottom: 1px solid #CFCDC8;
              padding-bottom: 4px; }
 section h3 { font-size: 1.05rem; margin: 18px 0 4px; }
-.names { margin: 0; padding-left: 20px; }
+/* co-applicants and project manager: smaller photos side by side */
+.people { display: flex; flex-wrap: wrap; gap: 24px; justify-content: center; }
+.person.small { margin: 6px 0 0; width: 200px; }
+.person.small img { width: 100px; height: 100px; }
+.person.small figcaption { font-size: 1rem; font-weight: 500; }
 
 @media (max-width: 600px) {
   main > section p { text-align: left; }
@@ -87,7 +103,8 @@ section h3 { font-size: 1.05rem; margin: 18px 0 4px; }
   text-align: justify;
   hyphens: auto;
 }
-.intro::first-letter {
+/* the large first word ("If"), in place of a large first letter only */
+.intro .dropcap {
   float: left;
   font-size: 4.6em;
   line-height: 0.82;
