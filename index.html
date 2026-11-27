@@ -50,6 +50,10 @@
         <figcaption>Lisa DeBruine</figcaption>
       </figure>
     </div>
+    <p>Users of Metacheck need to know how often each module is right, so they can decide whether and when to rely on it. Providing this information is harder than it seems. The power module, for example, detects paragraphs that contain a power analysis, and then checks whether eight essential aspects are reported. A single percentage correct per aspect hides that false positives and false negatives have different consequences for different uses, and failing to detect a power analysis at all makes all eight classifications wrong. For other modules, such as the detection of conflict of interest statements, the error rates depend on what is counted as a true negative, and change whenever the software that reads PDFs improves.</p>
+    <p>We will first create ground truth for some of our more complex modules, using AI-assisted annotation in Label Studio, and document the process. This allows us to test whether modules that use large language models meaningfully outperform deterministic code.</p>
+    <p>We will then build infrastructure for continuous validation. When the software that reads PDFs improves, all stored papers are read again, all modules are rerun, and the validation statistics of every module are updated. When new ground truth is added for one module, only that module is rerun on the relevant papers. Documentation will make it easy for the community to contribute new ground truth sets.</p>
+    <p>Finally, we will build the validation information into Metacheck itself, so that error rates are transparent to users. Researchers can use it to interpret their report before submission, reviewers to decide which tasks to automate, and metascientists to decide which modules are accurate enough for robust analyses. Methodologists can contribute ground truth for the research practices they want to help others improve.</p>
   </section>
 
   <section>
